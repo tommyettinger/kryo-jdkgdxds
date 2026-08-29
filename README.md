@@ -5,14 +5,15 @@ Kryo 5.x support for classes from [jdkgdxds](https://github.com/tommyettinger/jd
 
 Use JitPack.io as your repository (which gdx-liftoff projects already can do) and depend on:
 ```
-implementation "com.github.tommyettinger:kryo-jdkgdxds:2.1.8.2"
+implementation "com.github.tommyettinger:kryo-jdkgdxds:2.1.9.2"
 ```
 
-This release is compatible with jdkgdxds 2.1.8 and Kryo 5.6.2 .
+This release is compatible with jdkgdxds 2.1.9 and Kryo 5.6.2 .
 
 ## Usage
 
-Register the jdkgdxds types using their appropriate serializers from this library. You can look at the tests here
+Register the jdkgdxds types using their appropriate serializers from this library. You can look at the tests
+[here](https://github.com/tommyettinger/kryo-jdkgdxds/tree/main/src/test/java/com/github/tommyettinger/kryo/jdkgdxds)
 for how they do this, or just see the source for ObjectDeque's serialization test here:
 
 ```java
