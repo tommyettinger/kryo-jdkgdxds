@@ -6,7 +6,7 @@ buildscript {
         gradlePluginPortal()
     }
     dependencies {
-        classpath 'com.vanniktech:gradle-maven-publish-plugin:0.36.0'
+        classpath 'com.vanniktech:gradle-maven-publish-plugin:0.37.0'
     }
 }
 
@@ -80,7 +80,7 @@ idea.module.excludeDirs += [file("docs/")]
 dependencies {
     api "com.esotericsoftware:kryo:$kryoVersion"
     api "com.github.tommyettinger:digital:0.10.3"
-    api "com.github.tommyettinger:kryo-digital:0.10.3.2"
+    api "com.github.tommyettinger:kryo-digital:0.10.3.3"
     api "com.github.tommyettinger:jdkgdxds:$jdkgdxdsVersion"
     testImplementation "junit:junit:4.13.2"
 }
