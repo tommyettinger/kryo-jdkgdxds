@@ -5,10 +5,11 @@ Kryo 5.x support for classes from [jdkgdxds](https://github.com/tommyettinger/jd
 
 Use JitPack.io as your repository (which gdx-liftoff projects already can do) and depend on:
 ```
-implementation "com.github.tommyettinger:kryo-jdkgdxds:2.1.9.3"
+implementation "com.github.tommyettinger:kryo-jdkgdxds:2.1.10.3"
 ```
 
-This release is compatible with jdkgdxds 2.1.9 and Kryo 5.7.1 .
+This release is compatible with jdkgdxds 2.1.10 and Kryo 5.7.1 .
+It pulls in digital 0.10.4 and kryo-digital 0.10.4.3 transitively.
 
 ## Usage
 
